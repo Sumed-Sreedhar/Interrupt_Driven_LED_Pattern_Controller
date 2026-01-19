@@ -1,0 +1,12 @@
+../Core/Src/main.c:87:5:main	1
+../Core/Src/main.c:134:6:SystemClock_Config	3
+../Core/Src/main.c:182:13:MX_TIM2_Init	4
+../Core/Src/main.c:227:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:260:13:MX_GPIO_Init	1
+../Core/Src/main.c:299:13:LED_State	2
+../Core/Src/main.c:312:13:BLINK	1
+../Core/Src/main.c:318:13:DOUBLE_BLINK	6
+../Core/Src/main.c:356:13:TRIPLE_BLINK	6
+../Core/Src/main.c:394:6:HAL_GPIO_EXTI_Callback	7
+../Core/Src/main.c:459:6:HAL_TIM_PeriodElapsedCallback	8
+../Core/Src/main.c:511:6:Error_Handler	1
